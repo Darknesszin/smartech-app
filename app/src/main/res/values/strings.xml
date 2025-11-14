@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">smartech-app</string>
+    <string name="smartech_solutions">SMARTECH solutions</string>
+    <string name="realizar_login">Realizar login</string>
+</resources>
